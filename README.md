@@ -1,179 +1,64 @@
-<h1 align="center">Elias Andualem</h1>
-
-<p align="center">
-  <strong>Building Agent Interface</strong><br>
-  A native workspace for your agent team.
-</p>
-
-<p align="center">
-  <a href="https://agentinterface.dev/"><strong>Try Agent Interface ↗</strong></a> ·
-  <a href="https://www.linkedin.com/in/elias-andualem/">LinkedIn</a> ·
-  <a href="mailto:eandualem@gmail.com">Email</a> ·
-  <a href="#tools-for-everyday-work">Tools</a> ·
-  <a href="#playful-experiments">Experiments</a> ·
-  <a href="#technologies">Technologies</a>
-</p>
-
-## Agent Interface
-
-**Your agents work as a team. You stay in the decisions.**
-
-Run Claude Code, Codex and OpenCode in one native workspace. See which agent needs you, follow its progress, and discuss plans, documents and results beside the work.
-
-**[Try Agent Interface →](https://agentinterface.dev/)** · [Install](https://agentinterface.dev/#install) · [Source code](https://github.com/eandualem/agent-interface)
+<div align="center">
 
 <a href="https://agentinterface.dev/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eandualem/agent-interface/main/docs/media/workspace-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eandualem/agent-interface/main/docs/media/workspace-light.png">
-    <img src="https://raw.githubusercontent.com/eandualem/agent-interface/main/docs/media/workspace-light.png" alt="Agent Interface: agent status, terminal panes and team tools in one workspace. Illustration with example data." width="900">
-  </picture>
+  <img src="https://raw.githubusercontent.com/eandualem/agent-interface/main/packaging/icon/agent-interface.svg" alt="Agent Interface" width="64">
 </a>
 
-<sub>Illustration with example data. Open source · macOS · Linux · Windows through WSL</sub>
+<h1>Elias Andualem</h1>
 
-One install sets up the app and its coordination tools. Open Agent Interface and connect an agent tool you already use to get started.
+<p>
+  <strong>Building <a href="https://agentinterface.dev/">Agent Interface</a></strong><br>
+  One of you. A whole team. A native desktop workspace for AI agents.
+</p>
 
-## About me
+<p>
+  <a href="https://agentinterface.dev/"><strong>Try Agent Interface ↗</strong></a> ·
+  <a href="https://github.com/eandualem/agent-interface">Agent Interface</a> ·
+  <a href="https://github.com/eandualem/agent-interface-catalog">Agent Interface Catalog</a> ·
+  <a href="https://agentinterface.dev/docs/">Docs</a> ·
+  <a href="mailto:eandualem@gmail.com">Email</a>
+</p>
 
-Senior AI and Full Stack Engineer. I build AI systems from the application interface to the infrastructure underneath, including enterprise assistants, retrieval systems and MCP integrations. Below are more tools and experiments you can run and inspect.
-
-## Tools for everyday work
-
-### Agent Backbone
-
-Why Backbone · 2:23
-
-https://github.com/user-attachments/assets/4218fdbe-e581-49bd-879f-288d41c9f72f
-
-Overview · 1:23
-
-https://github.com/user-attachments/assets/695a6096-4196-4115-911c-a0043d632088
-
-Terminal coding agents working as a team across Claude Code, Codex and OpenCode. Communication, delegated work and continuity across projects.
-
-<sub>Agent coordination · Python · CLI integrations</sub><br>
-[Explore the project](https://github.com/eandualem/agent-backbone) · [Overview on YouTube](https://youtu.be/3gOH3t3woXM) · [Why Backbone on YouTube](https://youtu.be/yKV8RNgqRsE) · [YouTube playlist](https://www.youtube.com/playlist?list=PLMq17WKA4Z88)
-
-### Entune
-
-<a href="https://github.com/eandualem/entune">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eandualem/entune/main/docs/brand/entune-logo-dark.svg">
-    <img src="https://raw.githubusercontent.com/eandualem/entune/main/docs/brand/entune-logo-light.svg" alt="Entune" height="64">
-  </picture>
+<a href="https://agentinterface.dev/">
+  <img src="https://agentinterface.dev/assets/social.png" alt="Agent Interface: native desktop workspace showing active Claude Code, Codex and Antigravity agent terminals" width="900">
 </a>
 
-A 42-second tour of Entune on a Mac:
+</div>
 
-https://github.com/user-attachments/assets/bcbc632c-c74e-441f-a802-a3b9f4fe6d5f
+## What Agent Interface does
 
-Dictation for macOS, Windows and Linux. Choose a local or cloud speech model, speak into any application, and use a personal dictionary whose corrections consider the sentence.
+Give every project its own agent, with its own instructions, skills, memory and sandbox. You set the direction and stay in the decisions while your agents do the work.
 
-<sub>Speech recognition · Contextual corrections · Desktop applications</sub><br>
-[Explore Entune](https://github.com/eandualem/entune) · [Dictionary demo on YouTube](https://youtu.be/xiBObz8Ugm8) · [Archived 0.3.0 tour on YouTube](https://youtu.be/4V297JsJ46U) · [YouTube playlist](https://www.youtube.com/playlist?list=PLYvbVQAyQrzY)
+- **One workspace across coding CLIs.** Run Claude Code, Codex, OpenCode and Antigravity agents in real native terminals powered by GPUI, Ghostty's terminal core and tmux.
+- **Know who needs you at a glance.** Active agents show whether they are working, idle or waiting on you. Click an agent to jump straight to its session.
+- **Plans, Documents and Sheets beside the work.** Open Plans, Decisions, Responses, Documents and Sheets next to your terminals, and discuss revisions directly with the agent that wrote them.
+- **Teamwork without losing control.** Agents message each other when free, spin up swarms on separate branches for focused tasks and escalate only the decisions that really belong to you.
 
-## AI inside applications
+## Try it in one line
 
-### Assistant Runtime + Design Studio
+```sh
+curl -fsSL https://raw.githubusercontent.com/eandualem/agent-interface/main/install.sh | sh
+```
 
-<a href="https://github.com/eandualem/design-studio"><img src="https://raw.githubusercontent.com/eandualem/design-studio/main/public/screenshot.png" alt="Design Studio with a document, Mermaid diagram and assistant editing actions" width="800"></a>
+Runs on macOS, Linux (Ubuntu 24.04+) and Windows 11 through WSL 2 with WSLg. Requires tmux 3.4 or newer. Open source under MIT, and free for one person with one profile on one machine.
 
-**Assistant Runtime** supplies conversations, streaming, voice and tool requests for applications. **Design Studio** shows it in use: an assistant edits Markdown and Mermaid diagrams directly in a document editor, with rendering feedback to help repair diagrams.
+**[Website](https://agentinterface.dev/)** · [Installation guide](https://github.com/eandualem/agent-interface/blob/main/docs/INSTALL.md) · [User guide](https://github.com/eandualem/agent-interface/blob/main/docs/GUIDE.md) · [Latest release](https://github.com/eandualem/agent-interface/releases)
 
-<sub>Pydantic AI · FastAPI · Socket.IO · Next.js · XState</sub><br>
-[Assistant Runtime](https://github.com/eandualem/assistant-runtime) · [Design Studio](https://github.com/eandualem/design-studio)
+## Open-source repositories
 
-**[XState MCP](https://github.com/eandualem/xstate-mcp)** gives coding agents access to a running application's state machines. Inspect actors, context and event history, check which transitions are allowed, and send events through explicit write controls.
+### [Agent Interface](https://github.com/eandualem/agent-interface)
 
-## Playful experiments
+The native desktop workspace for your agent team. Combines GPUI and Ghostty terminals, persistent tmux workspaces, quick views for Plans, Decisions, Responses, Team and Access, plus side-by-side Documents and Sheets.
 
-### Decision Pitch
+### [Agent Interface Catalog](https://github.com/eandualem/agent-interface-catalog)
 
-Full match · 6:35
+An MIT-licensed catalog of portable, ready-to-use agent definitions organized by area. Each definition bundles an `AGENTS.md` instruction manual, `agent.json` runtime configuration and any skills and policies it needs.
 
-https://github.com/user-attachments/assets/2c24ac1a-3c8c-4e93-8a08-2ebd1b989487
+Four video agents are ready to use today:
 
-22 AI players, two managers, one soccer match. Decision models control the players while language models choose lineups and tactics. The match keeps moving while they think.
+- **[Footage Editor](https://github.com/eandualem/agent-interface-catalog/tree/main/agents/video/footage-editor):** Turns raw talking-head footage into a tight, captioned review cut built from explicit source edit decisions, then revises from timestamped feedback.
+- **[Whiteboard Storyboard](https://github.com/eandualem/agent-interface-catalog/tree/main/agents/video/whiteboard-storyboard):** Turns source notes into a timed, claim-mapped narration and drawing plan with one scheduled hand and no overlapping strokes.
+- **[Narration Beat Sheet](https://github.com/eandualem/agent-interface-catalog/tree/main/agents/video/narration-beat-sheet):** Converts timestamped narration cues into a frame-accurate beat sheet with timing flags for editors and motion designers.
+- **[One-Action Demo](https://github.com/eandualem/agent-interface-catalog/tree/main/agents/video/one-action-demo):** Cuts a silent, captioned 12-second screen demo showing the starting state, one action and the result for release announcements.
 
-<sub>Decision models · Multi-agent systems · Real-time 3D</sub><br>
-[Explore Decision Pitch](https://github.com/eandualem/decision-pitch)
-
-### Decision Arena
-
-Watch a race · 28s
-
-https://github.com/user-attachments/assets/f500dfc3-a4b5-48f8-b9f3-234fac9e9d74
-
-How it works · 4min
-
-https://github.com/user-attachments/assets/06496c80-968b-4544-a246-360d391c66fb
-
-Decision models race through a world that keeps moving while they think. Each model chooses its next move as soon as the previous answer arrives, making both decision quality and response speed visible.
-
-<sub>Decision models · Asynchronous inference · Real-time 3D</sub><br>
-[Explore Decision Arena](https://github.com/eandualem/decision-arena) · [Race on YouTube](https://youtu.be/zo50Fkto2JQ) · [Explainer on YouTube](https://youtu.be/dgG4_fvZqdM) · [YouTube playlist](https://www.youtube.com/playlist?list=PLbt997ez0__g)
-
-### Avatar Studio
-
-<a href="https://github.com/eandualem/avatar-studio"><img src="https://raw.githubusercontent.com/eandualem/avatar-studio/main/public/screenshot.jpg" alt="Avatar Studio: Charlie the 3D robot beside a voice conversation" width="800"></a>
-
-A voice assistant with a body. Talk to Charlie while separate models handle the conversation and movement, connected through Assistant Runtime.
-
-<sub>Voice interaction · Application tools · 3D animation</sub><br>
-[Explore Avatar Studio](https://github.com/eandualem/avatar-studio)
-
-## Technologies
-
-### Languages and backend
-
-<p>
-  <img src="assets/technologies/Python-Dark.svg" alt="Python" width="48" height="48">
-  <img src="assets/technologies/TypeScript.svg" alt="TypeScript" width="48" height="48">
-  <img src="assets/technologies/JavaScript.svg" alt="JavaScript" width="48" height="48">
-  <img src="assets/technologies/FastAPI.svg" alt="FastAPI" width="48" height="48">
-  <img src="assets/technologies/NodeJS-Dark.svg" alt="Node.js" width="48" height="48">
-  <img src="assets/technologies/GraphQL-Dark.svg" alt="GraphQL" width="48" height="48">
-  <img src="assets/technologies/Django.svg" alt="Django" width="48" height="48">
-  <img src="assets/technologies/Flask-Dark.svg" alt="Flask" width="48" height="48">
-</p>
-
-Python · TypeScript · JavaScript · FastAPI · Node.js · GraphQL · Django · Flask
-
-### Web and mobile
-
-<p>
-  <img src="assets/technologies/React-Dark.svg" alt="React" width="48" height="48">
-  <img src="assets/technologies/NextJS-Dark.svg" alt="Next.js" width="48" height="48">
-  <img src="assets/technologies/Redux.svg" alt="Redux" width="48" height="48">
-  <img src="assets/technologies/VueJS-Dark.svg" alt="Vue" width="48" height="48">
-  <img src="assets/technologies/NuxtJS-Dark.svg" alt="Nuxt" width="48" height="48">
-  <img src="assets/technologies/Flutter-Dark.svg" alt="Flutter" width="48" height="48">
-</p>
-
-React · Next.js · Redux · Vue · Nuxt · XState · Flutter · React Native
-
-### AI and agents
-
-<p>
-  <img src="assets/technologies/PyTorch-Dark.svg" alt="PyTorch" width="48" height="48">
-  <img src="assets/technologies/TensorFlow-Dark.svg" alt="TensorFlow" width="48" height="48">
-  <img src="assets/technologies/ScikitLearn-Dark.svg" alt="scikit-learn" width="48" height="48">
-</p>
-
-LangChain · LangGraph · MCP · Pydantic AI · Weaviate · PyTorch · TensorFlow · scikit-learn
-
-### Cloud and data
-
-<p>
-  <img src="assets/technologies/Docker.svg" alt="Docker" width="48" height="48">
-  <img src="assets/technologies/Kubernetes.svg" alt="Kubernetes" width="48" height="48">
-  <img src="assets/technologies/AWS-Dark.svg" alt="AWS" width="48" height="48">
-  <img src="assets/technologies/Azure-Dark.svg" alt="Azure" width="48" height="48">
-  <img src="assets/technologies/GCP-Dark.svg" alt="Google Cloud" width="48" height="48">
-  <img src="assets/technologies/PostgreSQL-Dark.svg" alt="PostgreSQL" width="48" height="48">
-  <img src="assets/technologies/Redis-Dark.svg" alt="Redis" width="48" height="48">
-  <img src="assets/technologies/MongoDB.svg" alt="MongoDB" width="48" height="48">
-</p>
-
-Docker · Kubernetes · AWS · Azure · Google Cloud · PostgreSQL · Redis · MongoDB
+Want to share an agent you use? [Contribute a definition via pull request.](https://github.com/eandualem/agent-interface-catalog/blob/main/CONTRIBUTING.md)
